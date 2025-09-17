@@ -1,0 +1,72 @@
+
+body {
+    margin: 0px;
+    min-height: 100vh;
+	background: rgba(135,135,012,0.5);
+} 
+
+h1 {
+    font: 600 3.5em sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .5em;
+    color: rgba(000,000,000,.5);
+    text-align: center;
+    width: 100%;
+}
+
+h2 {
+    font: sans-serif;
+    text-align: center;
+    width: 100%;
+
+}
+
+#input_array, #input_number {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 0.5em;
+}
+
+#inp_array, #inp_number, #out_array {
+    height: 1.5em;
+    width: 50%;
+    margin: 0 auto;
+    background-color: rgba(012,135,135,0.5);
+}
+
+
+#inp_number {
+    width: 10%;
+}
+
+#button_container{
+    text-align: center;
+    height: 1.0em;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 0.5em;
+}
+#button {
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#button:hover {
+    background: rgba(204, 208, 227, 1);
+    transition: all 0.3s easy;
+    box-shadow: 0 4px 12px rgba(008, 008, 008, 0.5);
+    transform: translateX(5px);
+}
+
+#button:active {
+    transform: translateX(0);
+}
+
+#output_array {
+    text-align: center;
+    width: 100%;
+    color: white;
+    letter-spacing: .3em;
+}
+
